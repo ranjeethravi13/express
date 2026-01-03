@@ -1,0 +1,1 @@
+console.log("STARTING TEST FILE"); setInterval(() => { console.log("Still running..."); }, 1000);
